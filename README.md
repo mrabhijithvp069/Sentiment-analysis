@@ -2,18 +2,13 @@
 
 ## 🎯 Objective
 Develop machine learning models to classify emotions in text samples using a given dataset.  
-This project demonstrates text preprocessing, feature extraction, model training, and evaluation in a beginner‑friendly way.
-
----
-
-## 📂 Dataset
-The dataset is provided via Google Drive. Download and place it in your working directory before running the notebook.
+This project demonstrates text preprocessing, feature extraction, model training.
 
 ---
 
 ## 🛠️ Key Components
 
-### 1. Loading and Preprocessing (3 marks)
+### 1. Loading and Preprocessing 
 - Load the dataset using **pandas**.
 - Preprocess text:
   - Lowercasing
@@ -22,23 +17,20 @@ The dataset is provided via Google Drive. Download and place it in your working 
   - Stopword removal
 - **Impact:** These steps reduce noise and improve model performance by focusing on meaningful words.
 
-### 2. Feature Extraction (2 marks)
+### 2. Feature Extraction 
 - Used **TF-IDF Vectorizer** from scikit‑learn.
 - TF-IDF converts text into numerical features by giving higher weight to rare but important words.
 
-### 3. Model Development (2 marks)
+### 3. Model Development
 - Trained two models:
   - **Naive Bayes (MultinomialNB)**
   - **Support Vector Machine (LinearSVC)**
 
-### 4. Model Comparison (2 marks)
+### 4. Model Comparison
 - Evaluated using **Accuracy** and **F1-score**.
 - **Naive Bayes:** Simple, fast, effective for text classification.  
 - **SVM:** More powerful, often achieves higher accuracy but slower to train.  
 - Comparison helps decide which model is better suited for emotion classification.
-
-### 5. Timely Submission (1 mark)
-- Notebook is well‑structured, beginner‑friendly, and submitted on GitHub.
 
 ---
 
