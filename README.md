@@ -1,12 +1,12 @@
-# 📘 Sentiment Analysis Project
+#  Sentiment Analysis Project
 
-## 🎯 Objective
+##  Objective
 Develop machine learning models to classify emotions in text samples using a given dataset.  
 This project demonstrates text preprocessing, feature extraction, model training.
 
 ---
 
-## 🛠️ Key Components
+##  Key Components
 
 ### 1. Loading and Preprocessing 
 - Load the dataset using **pandas**.
