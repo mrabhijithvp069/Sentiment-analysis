@@ -1,4 +1,4 @@
-# 📘 Sentiment Analysis Project
+o# 📘 Sentiment Analysis Project
 
 ## 🎯 Objective
 Develop machine learning models to classify emotions in text samples using a given dataset.  
